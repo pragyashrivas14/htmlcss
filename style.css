@@ -1,0 +1,67 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.container{
+    height: 500px;
+    width: 600px;
+    background-color: bisque;
+    margin: auto;
+    border-radius: 10px;
+    /* text-align: center; */
+    /* font-size: 30px;
+    font-weight: bold; */
+    /* box-shadow: chartreuse; */
+}
+.title{
+        font-size: 30px;
+    font-weight: bold;
+    margin-left: 10px;
+}
+.sub-had{
+    font-size: 20px;
+}
+.form_container{
+    margin-top: 10px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    gap: 20px;
+}
+.form_control{
+    margin-left: 10px;
+    display: flex;
+    flex-direction: column;
+}
+label{
+    font-size:15px;
+}
+input,
+select,
+textarea{
+    padding: 6px 10px;
+    border: 2px solid black;
+    border-radius: 6px;
+}
+.botton{
+    display: flex;
+    justify-content: flex-end;
+    margin: 10px; 
+}
+.last{
+    background-color: brown;
+    border: 1px solid black;
+        border-radius: 10%; 
+
+}
+.last:hover{
+    background-color: aqua;
+    border: 2px solid red;
+}
+/* .textarea_control{
+    grid-column: 1 /span 2;
+}
+.textarea_control textarea{
+    width: 95%;
+
+} */
